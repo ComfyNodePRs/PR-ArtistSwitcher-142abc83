@@ -1,7 +1,7 @@
 [project]
 name = "artistswitcher"
 description = "This extension adds a custom node to ComfyUI that allows you to quickly select the desired artist tag along with a preview image of their style."
-version = "1.0"
+version = "1.1"
 license = {file = "LICENSE"}
 
 [project.urls]

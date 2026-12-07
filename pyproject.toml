@@ -11,5 +11,5 @@ Repository = "https://github.com/Lariany-Yana/ArtistSwitcher"
 [tool.comfy]
 PublisherId = "larianyana"
 DisplayName = "ArtistSwitcher"
-Icon = ""
-Banner = ""
+Icon = "https://raw.githubusercontent.com/Lariany-Yana/ArtistSwitcher/refs/heads/main/web/img/Icon.webp"
+Banner = "https://raw.githubusercontent.com/Lariany-Yana/ArtistSwitcher/refs/heads/main/web/img/Banner.webp"

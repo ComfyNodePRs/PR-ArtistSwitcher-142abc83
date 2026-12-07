@@ -1,0 +1,15 @@
+[project]
+name = "artistswitcher"
+description = "This extension adds a custom node to ComfyUI that allows you to quickly select the desired artist tag along with a preview image of their style."
+version = "1.0"
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/Lariany-Yana/ArtistSwitcher"
+#  Used by Comfy Registry https://registry.comfy.org
+
+[tool.comfy]
+PublisherId = "larianyana"
+DisplayName = "ArtistSwitcher"
+Icon = ""
+Banner = ""
